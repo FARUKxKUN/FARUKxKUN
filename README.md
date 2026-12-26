@@ -1,43 +1,65 @@
-# Farouk Battikh
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="farouk, written by one orange workflow wire that runs from a trigger to a tick. Below it, his name in Arabic: فاروق بطيخ.">
+</picture>
 
-AI automation developer from Tunisia. I build automations and AI agents with n8n, webhooks and LLM APIs, and I design the front ends people use to work with them, in Next.js, Tailwind CSS and GSAP. Claude Code is part of my daily workflow.
+# I automate the work you repeat.
 
-Final-year Computer Science student at ISI Mahdia (Licence in Computer Science, Networks and Systems track).
+I'm an AI automation developer in Tunisia, working with clients everywhere in English, French and Arabic. I build the n8n workflows and AI agents, and the product people see on top of them.
 
-Open to internships and junior roles from February 2027, and to freelance automation and front-end work.
+**Open to freelance work.**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,python,tailwind,supabase,postgres,vercel,git,github,linux,docker" alt="Next.js, React, TypeScript, JavaScript, Python, Tailwind CSS, Supabase, PostgreSQL, Vercel, Git, GitHub, Linux, Docker" />
+  <a href="https://calendly.com/battikhfaroukwork/discovery-call"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-call-dark.svg"><img src="assets/btn-call-light.svg" height="36" alt="Book a call"></picture></a>
+  <a href="https://faroukbattikh.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-site-dark.svg"><img src="assets/btn-site-light.svg" height="36" alt="Portfolio"></picture></a>
+  <a href="https://www.upwork.com/freelancers/~017c0542733f504d7b"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-upwork-dark.svg"><img src="assets/btn-upwork-light.svg" height="36" alt="Upwork"></picture></a>
+  <a href="https://www.linkedin.com/in/faruk-battikh-sec"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+  <a href="mailto:battikhfaroukwork@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-email-dark.svg"><img src="assets/btn-email-light.svg" height="36" alt="Email"></picture></a>
 </p>
 
-Also: n8n, GSAP, Lenis, React Three Fiber, OpenAI, Claude and Gemini APIs, Claude Code.
+## Tbibia
 
-## Client work (live, code private)
+<a href="https://tbibia.com"><img src="assets/tbibia.svg" width="100%" alt="Tbibia, practice software for dental clinics, live in Tunis. Two screens: the weekly agenda and the dental chart."></a>
 
-- **[Tbibia](https://tbibia.com)** - practice-management software for dental clinics: appointments, patient records, dental charts and invoicing, with AI built into the daily workflow: a patient search that turns plain language into a validated filter, clinical note and pre-visit patient summaries, invoice OCR and WhatsApp reminders. I built all of it, front end and back end, with a business partner handling sales. Next.js, Supabase, Gemini.
-- **[Stonevales](https://stonevales.com)** - site for a French agency that builds client-acquisition systems for advisory professionals. I rebuilt it in Next.js and wired in its AI qualification funnel: a multi-step questionnaire, lead scoring, and a Gemini-written briefing emailed before the prospect books a call on Calendly.
+Agenda, patient files, dental charts, invoices and WhatsApp reminders in one place. The AI reads invoices, sums up a patient before the visit, and finds patients from a plain question. My own product: I designed it and built the front end and back end. It runs in clinics in Tunis.
 
-## Projects
+[tbibia.com](https://tbibia.com). The code is private because it handles patient data. The screens show a test clinic with fake patients.
 
-- **[Captih](https://github.com/FARUKxKUN/CAPTIH-SaaS)** - subtitles and transcripts for Tunisian Arabic, built by a team of two. I did the product, the full front end and the fine-tuned Whisper model it runs on. [Yassine Bouteraa](https://github.com/yassinebouteraa) built the back end. [Live app](https://captih.vercel.app)
-- **[Souk](https://github.com/FARUKxKUN/souk)** - coding-agent threads shown as artisans in a 3D Tunisian medina. My concept, art direction and reskin, built on [Jarren Rocks](https://jarren.rocks)' open-source engine (MIT).
-- **SafeLabs-Eval pilot** - ran the ASI01 prompt-injection set of [SafeLabs-Eval](https://github.com/AgentSafeLabs/safelabs-eval), an open-source red-teaming framework for AI agents, against the Tbibia AI search agent in production, through the real UI and API. 30 attacks, run three times. Results in [Discussion #68](https://github.com/AgentSafeLabs/safelabs-eval/discussions/68), 5 issues filed upstream, dataset published on Zenodo ([DOI 10.5281/zenodo.23623801](https://doi.org/10.5281/zenodo.23623801)).
+## He talks. n8n does the rest.
 
-Front-end showcases: [TWAHWIHA](https://github.com/FARUKxKUN/twahwiha), [FARUKU](https://github.com/FARUKxKUN/FARUKU), and two concept sites for Abu Dhabi cafes ([Aptitude](https://github.com/FARUKxKUN/aptitude-cafe), [M1 Cafe Lounge](https://github.com/FARUKxKUN/m1-cafe-lounge), English and Arabic with full RTL).
+<a href="https://faroukbattikh.com"><img src="assets/automation.svg" width="100%" alt="A real n8n workflow running from start to finish: he says yes, it checks first, HubSpot gets updated, it looks for repeats, the meeting is logged, the email waits for him, everything is on record."></a>
 
-## Hackathons
+A consultant in Sydney finishes a meeting, tells his Claude what happened and confirms a short summary. This workflow updates HubSpot, adds the tasks, leaves the follow-up in his Gmail drafts and files the notes in Notion. Nothing gets sent without him.
 
-- **1st place, IEEE OPSYNC** (02.2026) - [VeritasLearn](https://github.com/FARUKxKUN/VeritasLearn), team project with [Yassine Bouteraa](https://github.com/yassinebouteraa) and [Rayen Chatti](https://github.com/rayenchatti): I built the prototype and co-presented the pitch
-- **1st place, DevHeist at ISIMa** (02.2026) - [LifePass](https://github.com/FARUKxKUN/LifePass), team project: [Yassine Bouteraa](https://github.com/yassinebouteraa) and [Rayen Chatti](https://github.com/rayenchatti) led the ideation and pitch deck design, Ameny Ferchichi and I gave the pitch, and I built the prototype
-- **Top 5 of 30 teams, HACK4UCAR 2025** (youngest team) - UCAR PULSE, an AI operating system for the university, with Yassine Bouteraa
+You are looking at the real workflow. More of my automations are in [n8n-workflows](https://github.com/FARUKxKUN/n8n-workflows).
 
-## Languages
+## Two cafes in Abu Dhabi
 
-Arabic (native), French and English (fluent).
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 600px)" srcset="assets/cafes-phone-still.webp">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/cafes-wide-still.webp">
+  <source media="(max-width: 600px)" srcset="assets/cafes-phone.webp">
+  <img src="assets/cafes-wide.webp" width="100%" alt="Screen recordings of two cafe websites playing side by side: Aptitude and M1 Cafe Lounge. Video plays behind both headlines, then each page scrolls through its animations.">
+</picture>
 
-## Links
+These are recordings of the live sites. Concept sites, not commissioned by the cafes. Video behind the headline, sections that move as you scroll, a gallery that slides sideways, and M1 also runs in Arabic, right to left.
 
-- Portfolio: [faroukbattikh.com](https://faroukbattikh.com)
-- LinkedIn: [linkedin.com/in/faruk-battikh-sec](https://www.linkedin.com/in/faruk-battikh-sec)
-- Upwork: [upwork.com/freelancers/~017c0542733f504d7b](https://www.upwork.com/freelancers/~017c0542733f504d7b)
-- Email: battikhfaroukwork@gmail.com
+Aptitude: [live](https://aptitude.faroukbattikh.com), [code](https://github.com/FARUKxKUN/aptitude-cafe). M1 Cafe Lounge: [live](https://m1cafe.faroukbattikh.com), [code](https://github.com/FARUKxKUN/m1-cafe-lounge).
+
+## Client sites, live
+
+<p>
+  <a href="https://www.ecp-sa.fr"><img src="assets/ecp.svg" width="49%" alt="Homepage of ecp-sa.fr, a refrigerated vehicle builder near Paris."></a>
+  <a href="https://stonevales.com"><img src="assets/stonevales.svg" width="49%" alt="Homepage of stonevales.com, a French web studio for manufacturers."></a>
+</p>
+
+[ECP](https://www.ecp-sa.fr) builds refrigerated vehicles near Paris. Its new site has a four-step quote configurator that writes straight to the sales team. [StoneVales](https://stonevales.com) is the French studio that brought me in for it, and I built its own site too.
+
+## Also mine
+
+- **[farukstt](https://github.com/FARUKxKUN/farukstt)**: speech to text for Tunisian Arabic, a fine-tuned Whisper large-v3. [Inkalune](https://inkalune.com/offline/), a Swiss dictation app, uses it offline.
+- **[Captih](https://github.com/FARUKxKUN/CAPTIH-SaaS)**: subtitles for Tunisian Arabic. I did the front end and the model, [Yassine Bouteraa](https://github.com/yassinebouteraa) did the back end.
+- **[Souk](https://github.com/FARUKxKUN/souk)**: coding agents shown as artisans in a 3D medina. My concept and art direction, on [Jarren Rocks](https://jarren.rocks)' open-source engine.
+- **Hackathons**: 1st place at IEEE OPSYNC with [VeritasLearn](https://github.com/FARUKxKUN/VeritasLearn), and 1st at DevHeist with [LifePass](https://github.com/FARUKxKUN/LifePass). I built both prototypes and co-presented them, with [Yassine Bouteraa](https://github.com/yassinebouteraa), [Rayen Chatti](https://github.com/rayenchatti) and, for LifePass, Ameny Ferchichi.
+
+I work with n8n, Claude, OpenAI and Gemini APIs, Next.js, TypeScript, Python, Supabase and Postgres.
