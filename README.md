@@ -63,3 +63,8 @@ Aptitude: [live](https://aptitude.faroukbattikh.com), [code](https://github.com/
 - **Hackathons**: 1st place at IEEE OPSYNC with [VeritasLearn](https://github.com/FARUKxKUN/VeritasLearn), and 1st at DevHeist with [LifePass](https://github.com/FARUKxKUN/LifePass). I built both prototypes and co-presented them, with [Yassine Bouteraa](https://github.com/yassinebouteraa), [Rayen Chatti](https://github.com/rayenchatti) and, for LifePass, Ameny Ferchichi.
 
 I work with n8n, Claude, OpenAI and Gemini APIs, Next.js, TypeScript, Python, Supabase and Postgres.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="My GitHub contribution graph. The squares move and spell FAROUK.">
+</picture>
