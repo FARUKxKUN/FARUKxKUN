@@ -5,7 +5,7 @@
 
 # I automate the work you repeat.
 
-I'm an AI automation developer in Tunisia, working with clients everywhere in English, French and Arabic. I build the n8n workflows and AI agents, and the product people see on top of them.
+I'm an AI automation developer in Tunisia, working with clients everywhere in English, French and Arabic. I build the workflows and AI agents, and the product people see on top of them.
 
 **Open to freelance work.**
 
